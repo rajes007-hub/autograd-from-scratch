@@ -30,7 +30,7 @@ I built this by following the concepts explained in his video and implementing e
 ##  Installation
 
 Clone the repository:
-git clone https://github.com/rajes007-hub/autograd-from-scratch
+git clone https://github.com/rajes007-hub/autograd-from-scratch.git
 
 
 
